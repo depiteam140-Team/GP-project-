@@ -1,10 +1,3 @@
-#!/usr/bin/env python3
-"""Extract Zeek logs from captures and create reproducible SOC review outputs.
-
-Run from any directory: python analyze_zeek_logs.py [--workspace PATH]
-Requires Zeek on PATH for PCAP extraction. Existing Zeek TSV logs are still
-reviewed when Zeek is unavailable. No third-party Python packages are needed.
-"""
 from __future__ import annotations
 import argparse, collections, csv, datetime as dt, json, math, os, re, shutil, subprocess, sys
 from pathlib import Path
